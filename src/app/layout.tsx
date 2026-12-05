@@ -50,14 +50,6 @@ export const metadata = {
       'Send files directly between browsers using WebRTC. No uploads, no cloud storage, and no middleman. Fast, secure, peer-to-peer file sharing. Forked from file.pizza.',
     url: 'https://www.cheezypizza.in',
     siteName: 'CheezyPizza',
-    images: [
-      {
-        url: 'https://www.cheezypizza.in/images/OG.png',
-        width: 1200,
-        height: 630,
-        alt: 'CheezyPizza Peer-to-Peer File Sharing',
-      },
-    ],
     type: 'website',
   },
 
@@ -66,7 +58,6 @@ export const metadata = {
     title: 'CheezyPizza — Peer-to-Peer File Transfers in Your Browser',
     description:
       'Send files directly between browsers using WebRTC. No uploads, no cloud storage, and no middleman. Fast, secure, peer-to-peer file sharing. Forked from file.pizza.',
-    images: ['https://www.cheezypizza.in/images/OG.png'],
   },
 }
 
