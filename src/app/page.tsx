@@ -123,10 +123,10 @@ export default function UploadPage(): JSX.Element {
         <TermsAcceptance />
         <StatsBar />
         <div className="flex flex-col lg:flex-row gap-5 w-full max-w-4xl">
-          <div className="flex-1 min-w-0">
+          <div className="flex flex-1 min-w-0">
             <WhatIsCheezyPizza />
           </div>
-          <div className="flex-1 min-w-0">
+          <div className="flex flex-1 min-w-0">
             <FeatureMenu />
           </div>
         </div>
